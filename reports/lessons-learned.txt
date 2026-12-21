@@ -1,0 +1,48 @@
+# LESSONS LEARNED — INC-001
+
+Incident: Attempted Unauthorized File Access
+
+Environment: Parrot Security OS — Cybersecurity Home Lab
+
+## 1. WHAT WORKED WELL
+
+- Linux file permissions successfully prevented unauthorized access during the observed tests.
+- Group-based access controls enforced separation between departments.
+- Auditd successfully recorded failed and successful file-open events.
+- Sudo logs provided additional information for event correlation.
+- SHA-256 hashing enabled evidence integrity verification.
+- Investigation files were organized and secured using restricted permissions.
+
+## 2. INVESTIGATION FINDINGS
+
+- Four failed file-open events were identified for employee1.
+- Zero successful file-open events were identified for employee1 in the collected audit evidence.
+- No unauthorized disclosure was confirmed.
+- Earlier activity could not be fully validated because Auditd file monitoring was not configured at the time.
+
+## 3. AREAS FOR IMPROVEMENT
+
+- Configure security monitoring before conducting access tests.
+- Implement persistent Auditd rules.
+- Establish centralized log collection.
+- Configure automated alerts for repeated unauthorized access attempts.
+- Conduct periodic user access reviews.
+- Maintain detailed incident timelines and evidence documentation.
+
+## 4. SKILLS DEVELOPED
+
+- Linux security administration
+- Identity and access management
+- Role-based access control
+- Log analysis and event correlation
+- Security incident investigation
+- Evidence collection and preservation
+- SHA-256 integrity verification
+- Incident assessment and containment planning
+- Incident reporting and escalation
+
+## 5. CONCLUSION
+
+This investigation demonstrated the importance of least privilege, continuous security monitoring, evidence integrity, and structured incident response procedures.
+
+The investigation was conducted entirely within a controlled cybersecurity home lab to develop practical SOC analyst skills.

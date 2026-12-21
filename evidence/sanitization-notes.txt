@@ -1,0 +1,47 @@
+EVIDENCE SANITIZATION RECORD
+
+Incident ID: INC-001
+Project: Linux Security Incident Response Lab
+Environment: Controlled Cybersecurity Home Lab
+
+PURPOSE
+
+Evidence was sanitized before inclusion in a public cybersecurity portfolio to protect personal information and remove unrelated administrative activity.
+
+MODIFICATIONS PERFORMED
+
+1. Replaced the original administrator username with labadmin.
+2. Replaced the original system hostname with soc-lab-host.
+3. Anonymized personal home directory paths.
+4. Extracted six relevant employee1 command entries from the broader sudo activity log.
+5. Removed the broader sudo activity log from the portfolio directory.
+6. Screened portfolio evidence for potentially sensitive information.
+7. Restricted local evidence file permissions to 600.
+
+INVESTIGATION FINDINGS
+
+- Six employee1 command entries.
+- Five restricted-file command entries.
+- One public-file command entry.
+- Four Auditd-confirmed denied file-open events.
+- Zero confirmed successful unauthorized file-open events in the collected evidence.
+
+LIMITATIONS
+
+The first restricted-file command occurred before Auditd file monitoring was configured. Its outcome cannot be established from the collected Auditd evidence.
+
+The simulated commands were executed by the lab administrator under the employee1 identity.
+
+EVIDENCE INTEGRITY
+
+Portfolio evidence consists of sanitized and filtered derivatives of the original investigation evidence.
+
+Original evidence is maintained separately in the private incident investigation directory.
+
+Separate SHA-256 hashes are maintained for the sanitized portfolio evidence.
+
+These hashes verify the integrity of the portfolio copies, not their equivalence to the original evidence.
+
+DISCLAIMER
+
+All activities were conducted in a controlled cybersecurity home lab for educational and professional development purposes.

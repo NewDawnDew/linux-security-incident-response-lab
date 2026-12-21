@@ -1,0 +1,1 @@
+-rw-r----- 1 labadmin security_team 53 Dec  4 16:34 /srv/company/security-report.txt

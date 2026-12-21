@@ -1,0 +1,2 @@
+-w /srv/company/confidential.txt -p rwa -k confidential_access
+-w /srv/company/security-report.txt -p rwa -k security_report

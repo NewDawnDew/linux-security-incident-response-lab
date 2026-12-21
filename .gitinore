@@ -1,0 +1,25 @@
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Credentials and sensitive files
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+
+# Private investigation evidence
+raw-evidence/
+original-evidence/
+private/
+secrets/
+
+# Operating system files
+.DS_Store
+Thumbs.db

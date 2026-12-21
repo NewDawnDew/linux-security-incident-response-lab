@@ -1,0 +1,37 @@
+INCIDENT CONTAINMENT PLAN
+
+Incident ID: INC-001
+Environment: Parrot OS Cybersecurity Home Lab
+Incident Type: Repeated Unauthorized File Access Attempts
+Provisional Severity: Medium (P3)
+Account Investigated: employee1
+Affected Resource: /srv/company/security-report.txt
+
+INVESTIGATION FINDINGS
+
+- Five relevant sudo command invocations identified.
+- Four failed file-open events confirmed through Auditd.
+- Zero successful file-open events identified for employee1 in the collected audit evidence.
+- No confirmed unauthorized disclosure.
+- Earlier activity occurred before Auditd file monitoring was configured.
+
+PROPOSED CONTAINMENT ACTIONS
+
+1. Maintain existing restricted file permissions.
+2. Maintain separation between marketing\_team and security\_team.
+3. Continue Auditd monitoring of sensitive files.
+4. Preserve investigation evidence and SHA-256 hashes.
+5. Review employee1 access privileges.
+6. Escalate repeated unauthorized access attempts for further investigation.
+
+ESCALATION RECOMMENDATION
+
+Escalate to an L2 SOC analyst for further investigation of the simulated unauthorized activity.
+
+Account suspension is not currently recommended because no successful unauthorized access has been established.
+
+STATUS
+
+Access attempts blocked in the observed tests. Investigation pending final review.
+
+This incident is part of a controlled cybersecurity home lab simulation.

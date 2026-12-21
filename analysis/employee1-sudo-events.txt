@@ -1,0 +1,5 @@
+Dec 04 16:45:32 soc-lab-host sudo[81553]: labadmin : TTY=pts/1 ; PWD=/home/labadmin/cybersecurity-lab/iam ; USER=employee1 ; COMMAND=/usr/bin/cat /srv/company/security-report.txt
+Dec 07 13:30:36 soc-lab-host sudo[3655]: labadmin : TTY=pts/1 ; PWD=/home/labadmin/cybersecurity-lab/log-analysis ; USER=employee1 ; COMMAND=/usr/bin/cat /srv/company/security-report.txt
+Dec 07 13:59:24 soc-lab-host sudo[3924]: labadmin : TTY=pts/1 ; PWD=/home/labadmin/cybersecurity-lab/log-analysis ; USER=employee1 ; COMMAND=/usr/bin/cat /srv/company/security-report.txt
+Dec 07 14:52:01 soc-lab-host sudo[2118]: labadmin : TTY=pts/1 ; PWD=/home/labadmin ; USER=employee1 ; COMMAND=/usr/bin/cat /srv/company/security-report.txt
+Dec 07 14:57:01 soc-lab-host sudo[2147]: labadmin : TTY=pts/1 ; PWD=/home/labadmin ; USER=employee1 ; COMMAND=/usr/bin/cat /srv/company/security-report.txt

@@ -1,0 +1,35 @@
+digraph IncidentResponse {
+    rankdir=TB;
+    bgcolor="white";
+    labelloc="t";
+    label="Linux Security Incident Response Lab";
+    fontsize=22;
+    fontname="Arial";
+
+    node [
+        shape=box,
+        style="rounded,filled",
+        fontname="Arial",
+        fontcolor="white",
+        width=4,
+        height=0.8
+    ];
+
+    edge [color="#64748b", penwidth=2];
+
+    A [label="Security Assessment\nPermissions and Audit Rules", fillcolor="#475569"];
+
+    B [label="Incident Detection\nUnauthorized Access Attempts", fillcolor="#b91c1c"];
+
+    C [label="Evidence Collection\nAudit Logs and Sudo Activity", fillcolor="#2563eb"];
+
+    D [label="Incident Investigation\nFailed and Successful Access", fillcolor="#2563eb"];
+
+    E [label="Evidence Integrity\nSHA-256 Verification", fillcolor="#0f766e"];
+
+    F [label="Containment Planning\nAccess Control and Remediation", fillcolor="#a16207"];
+
+    G [label="Incident Reporting\nFindings and Lessons Learned", fillcolor="#15803d"];
+
+    A -> B -> C -> D -> E -> F -> G;
+}

@@ -1,0 +1,20 @@
+----
+type=PROCTITLE msg=audit(12/07/2026 13:30:36.115:328) : proctitle=cat /srv/company/security-report.txt 
+type=PATH msg=audit(12/07/2026 13:30:36.115:328) : item=0 name=/srv/company/security-report.txt inode=813003 dev=00:1c mode=file,640 ouid=labadmin ogid=security_team rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=CWD msg=audit(12/07/2026 13:30:36.115:328) : cwd=/home/labadmin/cybersecurity-lab/log-analysis 
+type=SYSCALL msg=audit(12/07/2026 13:30:36.115:328) : arch=x86_64 syscall=openat success=no exit=EACCES(Permission denied) a0=AT_FDCWD a1=0x7fff23c0f5c3 a2=O_RDONLY a3=0x0 items=1 ppid=3657 pid=3662 auid=labadmin uid=employee1 gid=employee1 euid=employee1 suid=employee1 fsuid=employee1 egid=employee1 sgid=employee1 fsgid=employee1 tty=pts2 ses=3 comm=cat exe=/usr/bin/cat subj=unconfined key=security_report 
+----
+type=PROCTITLE msg=audit(12/07/2026 13:59:24.058:453) : proctitle=cat /srv/company/security-report.txt 
+type=PATH msg=audit(12/07/2026 13:59:24.058:453) : item=0 name=/srv/company/security-report.txt inode=813003 dev=00:1c mode=file,640 ouid=labadmin ogid=security_team rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=CWD msg=audit(12/07/2026 13:59:24.058:453) : cwd=/home/labadmin/cybersecurity-lab/log-analysis 
+type=SYSCALL msg=audit(12/07/2026 13:59:24.058:453) : arch=x86_64 syscall=openat success=no exit=EACCES(Permission denied) a0=AT_FDCWD a1=0x7fffe21805c3 a2=O_RDONLY a3=0x0 items=1 ppid=3926 pid=3927 auid=labadmin uid=employee1 gid=employee1 euid=employee1 suid=employee1 fsuid=employee1 egid=employee1 sgid=employee1 fsgid=employee1 tty=pts2 ses=3 comm=cat exe=/usr/bin/cat subj=unconfined key=security_report 
+----
+type=PROCTITLE msg=audit(12/07/2026 14:52:01.387:299) : proctitle=cat /srv/company/security-report.txt 
+type=PATH msg=audit(12/07/2026 14:52:01.387:299) : item=0 name=/srv/company/security-report.txt inode=813003 dev=00:1c mode=file,640 ouid=labadmin ogid=security_team rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=CWD msg=audit(12/07/2026 14:52:01.387:299) : cwd=/home/labadmin 
+type=SYSCALL msg=audit(12/07/2026 14:52:01.387:299) : arch=x86_64 syscall=openat success=no exit=EACCES(Permission denied) a0=AT_FDCWD a1=0x7ffe6d1225c3 a2=O_RDONLY a3=0x0 items=1 ppid=2120 pid=2121 auid=labadmin uid=employee1 gid=employee1 euid=employee1 suid=employee1 fsuid=employee1 egid=employee1 sgid=employee1 fsgid=employee1 tty=pts2 ses=3 comm=cat exe=/usr/bin/cat subj=unconfined key=security_report 
+----
+type=PROCTITLE msg=audit(12/07/2026 14:57:01.286:325) : proctitle=cat /srv/company/security-report.txt 
+type=PATH msg=audit(12/07/2026 14:57:01.286:325) : item=0 name=/srv/company/security-report.txt inode=813003 dev=00:1c mode=file,640 ouid=labadmin ogid=security_team rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=CWD msg=audit(12/07/2026 14:57:01.286:325) : cwd=/home/labadmin 
+type=SYSCALL msg=audit(12/07/2026 14:57:01.286:325) : arch=x86_64 syscall=openat success=no exit=EACCES(Permission denied) a0=AT_FDCWD a1=0x7fff8b19c5c3 a2=O_RDONLY a3=0x0 items=1 ppid=2149 pid=2150 auid=labadmin uid=employee1 gid=employee1 euid=employee1 suid=employee1 fsuid=employee1 egid=employee1 sgid=employee1 fsgid=employee1 tty=pts2 ses=3 comm=cat exe=/usr/bin/cat subj=unconfined key=security_report 

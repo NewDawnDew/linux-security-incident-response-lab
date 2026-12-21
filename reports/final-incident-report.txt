@@ -1,0 +1,96 @@
+# FINAL SECURITY INCIDENT REPORT
+
+Incident ID: INC-001
+Incident Type: Attempted Unauthorized File Access
+Environment: Parrot OS Cybersecurity Home Lab
+Analyst: Gbolahan Olowonyo
+Report Date: December 9, 2026
+Proposed Severity: Medium
+Classification: Simulated Access Control Violation
+
+## 1. EXECUTIVE SUMMARY
+
+A simulated security investigation was conducted following repeated attempts to access a restricted security report using the employee1 account, which belongs to the marketing_team group.
+
+The investigation identified five relevant sudo command records and four confirmed failed file-open events through Linux Auditd.
+
+No successful file-open events involving employee1 were identified in the collected audit evidence. No unauthorized disclosure was confirmed.
+
+## 2. AFFECTED ASSET
+
+File: /srv/company/security-report.txt
+
+Authorized Group: security_team
+
+File Permissions: 640
+
+The file contains simulated security-related information intended for authorized personnel.
+
+## 3. INVESTIGATION METHODOLOGY
+
+The following activities were performed:
+
+- Reviewed user accounts and group memberships.
+- Examined Linux file permissions.
+- Collected and analyzed sudo activity logs.
+- Configured Auditd monitoring for sensitive files.
+- Correlated sudo activity with Auditd events.
+- Examined successful and unsuccessful file-open events.
+- Collected and secured investigation evidence.
+- Generated and verified SHA-256 evidence hashes.
+- Assessed existing access control mechanisms.
+
+## 4. KEY FINDINGS
+
+- Five relevant sudo command records involving employee1.
+- Four confirmed failed file-open events.
+- Zero successful file-open events involving employee1 in the collected audit evidence.
+- The employee1 account belongs to marketing_team.
+- The restricted file belongs to security_team.
+- Linux file permissions prevented unauthorized access during observed tests.
+- Earlier activity occurred before Auditd file monitoring was configured.
+
+The sudo commands were initiated by the lab administrator using employee1 as the target account. This was a controlled simulation, not actual malicious employee activity.
+
+## 5. IMPACT ASSESSMENT
+
+Confidentiality: No confirmed unauthorized disclosure.
+
+Integrity: No unauthorized modification established.
+
+Availability: No disruption identified during the simulation.
+
+The available evidence does not establish a successful security breach.
+
+## 6. CONTAINMENT AND RESPONSE
+
+- Maintain existing restricted file permissions.
+- Maintain separation between marketing_team and security_team.
+- Continue Auditd monitoring.
+- Preserve collected investigation evidence.
+- Review employee1 access privileges.
+- Recommend escalation to an L2 SOC analyst in an equivalent production incident.
+
+## 7. RECOMMENDATIONS
+
+- Conduct periodic user access reviews.
+- Enforce the principle of least privilege.
+- Configure persistent Auditd monitoring rules.
+- Implement centralized security logging.
+- Configure alerts for repeated unauthorized access attempts.
+- Regularly verify evidence integrity.
+- Establish documented incident response procedures.
+
+## 8. INVESTIGATION LIMITATIONS
+
+Auditd file monitoring was not configured during all earlier activity. Therefore, the collected audit evidence cannot establish the outcome of every historical access attempt.
+
+## 9. CONCLUSION
+
+The investigation demonstrated that Linux access controls successfully prevented unauthorized file access during the observed tests.
+
+The collected evidence supports the identification of attempted unauthorized access but does not establish successful unauthorized disclosure.
+
+This investigation was conducted entirely within a controlled cybersecurity home lab.
+
+Status: L1 investigation completed. Recommended escalation and final review in an equivalent production environment.
